@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Zehra 👋
 
-<!--
-**zehraBulut/zehraBulut** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Salesforce Developer & QA Engineer | Admin**
 
-Here are some ideas to get you started:
+I build and test solutions on the Salesforce platform. I currently work at **Dragin**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ What I work with
+- **Development:** Apex, Lightning Web Components (LWC), Flow, Visualforce
+- **Testing:** Gearset test automation, manual E2E QA
+- **Tools:** VS Code, Salesforce CLI, Git
+
+## 🏅 Trailhead
+Triple Star Ranger | Agentblazer Legend
+
+## 🔗 Find me
+- [Portfolio](https://zehrabulut.github.io)
+- [LinkedIn](https://www.linkedin.com/in/zehra-bulut/)
+- [Trailhead](https://www.salesforce.com/trailblazer/dezgr)
